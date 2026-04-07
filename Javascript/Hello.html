@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+#demo {
+  color: blue;
+}
+
+button {
+  background-color: green;
+  color: white;
+}
+</style>
+</head>
+<body>
+<h2 id="demo">Hello</h2>
+
+<button onclick="changeText()">Click Me</button>
+
+<script>
+function changeText()
+{
+document.getElementById("demo").innerHTML = "Welcome!";
+console.log("Hello How Are You?");
+}
+</script>
+
+</body>
+</html>
