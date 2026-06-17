@@ -78,6 +78,8 @@ function test()
     console.log(x);
 }
 
+
+
 test();
 //console.log(x);
 
@@ -172,3 +174,58 @@ checkPassword("admin");
 //Bussiness Logic 
 //Test data handle
 //Validation
+
+
+
+
+function outer1()
+{
+    let message = "Hello"
+
+    function inner1()
+    {
+        console.log(message)
+    }
+
+    inner1()
+}
+
+outer1();
+
+
+function outer2()
+{
+   
+
+    function inner2()
+    {
+       let message = "Hai"
+    }
+
+    inner2()
+    console.log(message)
+}
+
+outer2();
+
+
+function outer3()
+{
+    let message = "Hello"   
+}
+
+outer3()
+//console.log(message)      
+function addNumbers(a, b)
+{
+    return a + b;
+}
+
+console.log(addNumbers(10, 20));
+
+function addThreeValues(a, b, c)
+{
+    return a + b + c;
+}
+
+console.log(addThreeValues(10, 20, 30));

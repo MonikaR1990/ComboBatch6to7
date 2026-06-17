@@ -19,7 +19,7 @@ class Hotel
 
     displayRate()
     {
-        console.log("Tea Price: " + this.tea);
+        consolze.log("Tea Price: " + this.tea);
         console.log("Coffee Price: " + this.coffee);
         console.log("Tiffin: " + this.tiffin);
     }

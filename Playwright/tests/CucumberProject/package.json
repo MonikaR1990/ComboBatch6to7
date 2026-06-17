@@ -1,0 +1,16 @@
+{
+  "name": "cucumberproject",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "cucumber-js features/**/*.feature --import steps/**/*.js --import hooks/hooks.js --format progress --format htn:reports/cucumber-report.json"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@cucumber/cucumber": "^13.0.0"
+  }
+}

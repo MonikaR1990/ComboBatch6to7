@@ -9,6 +9,10 @@
 let a = 10;
 let b = 20;
 
+a = "Bala";
+
+
+
 //a = a + 5;
 //a+=5;
 
@@ -67,16 +71,17 @@ console.log(5>6 || 5!=5);
 
 let p = 5;
 
-//p++ = post increment p = p + 1;
-console.log(p++); //5 //p = 6
+console.log(p++); //post increment
 
+console.log(p) //6
 
+console.log(p--);
 
-console.log(++p); //7
+console.log(p); 
 
-console.log(p--); //7
+console.log(++p);
 
-console.log(--p); //5
+console.log(--p)
 
 
 let s = 1

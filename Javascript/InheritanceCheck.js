@@ -67,3 +67,13 @@ e.warranty();
 let c = new Clothing("Luna")
 c.showProduct();
 c.size();
+
+
+let count = 5;
+
+while (count > 0) {
+    console.log("Countdown:", count);
+    count--;
+}
+
+console.log("Time's up!");

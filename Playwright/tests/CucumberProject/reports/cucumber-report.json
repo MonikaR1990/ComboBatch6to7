@@ -1,0 +1,366 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "login-functionality;verify-that-user-able-to-login-successful-with-valid-credentials",
+        "keyword": "Scenario",
+        "line": 3,
+        "name": "Verify that user able to login successful with valid credentials",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 3491077600
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "user navigate to the login page",
+            "match": {
+              "location": "steps\\LoginSteps.js:9"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3706129898
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 5,
+            "name": "user enters username and password",
+            "match": {
+              "location": "steps\\LoginSteps.js:13"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 364068999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 6,
+            "name": "user clicks the Login button",
+            "match": {
+              "location": "steps\\LoginSteps.js:19"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 833846900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 7,
+            "name": "user should be navigate to the user home page",
+            "match": {
+              "location": "steps\\LoginSteps.js:22"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 249783299
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1188233500
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-functionality;verify-that-user-get-invalid-error-for-invalid-login",
+        "keyword": "Scenario",
+        "line": 9,
+        "name": "Verify that user get invalid error for invalid login",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1141401099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 10,
+            "name": "user navigate to the login page",
+            "match": {
+              "location": "steps\\LoginSteps.js:9"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 4870962898
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 11,
+            "name": "user enters invalid username and password",
+            "match": {
+              "location": "steps\\LoginSteps.js:16"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 111976998
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 12,
+            "name": "user clicks the Login button",
+            "match": {
+              "location": "steps\\LoginSteps.js:19"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 497234898
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 13,
+            "name": "user should see error message",
+            "match": {
+              "location": "steps\\LoginSteps.js:26"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 367289799
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 3529698400
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "login-functionality",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Login functionality",
+    "tags": [],
+    "uri": "features\\login.feature"
+  },
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "user-registration-functionality;verify-that-user-able-to-do-successful-registration-with-valid-data",
+        "keyword": "Scenario",
+        "line": 3,
+        "name": "Verify that user able to do successful registration with valid data",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1003490399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "user navigate to the registration page",
+            "match": {
+              "location": "steps\\RegistrationSteps.js:11"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3653453199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 5,
+            "name": "user selects gender",
+            "match": {
+              "location": "steps\\RegistrationSteps.js:16"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 113972798
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 6,
+            "name": "user enters the registration details",
+            "match": {
+              "location": "steps\\RegistrationSteps.js:20"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 183354300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 7,
+            "name": "user clicks Register",
+            "match": {
+              "location": "steps\\RegistrationSteps.js:24"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1076563298
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 8,
+            "name": "user sholud register successfully",
+            "match": {
+              "location": "steps\\RegistrationSteps.js:28"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 62243100
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1094453000
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "user-registration-functionality;verify-user-cannot-register-with-an-already-registered-email",
+        "keyword": "Scenario",
+        "line": 10,
+        "name": "Verify user cannot register with an already registered email",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1134611599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 11,
+            "name": "user navigate to the registration page",
+            "match": {
+              "location": "steps\\RegistrationSteps.js:11"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3231480399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 12,
+            "name": "user selects gender",
+            "match": {
+              "location": "steps\\RegistrationSteps.js:16"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 83513299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 13,
+            "name": "user enters the registration details",
+            "match": {
+              "location": "steps\\RegistrationSteps.js:20"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 152824299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 14,
+            "name": "user clicks Register",
+            "match": {
+              "location": "steps\\RegistrationSteps.js:24"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 619604598
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 15,
+            "name": "user should see email already exists error message",
+            "match": {
+              "location": "steps\\RegistrationSteps.js:32"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 95089498
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 2074129400
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "user-registration-functionality",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "User Registration Functionality",
+    "tags": [],
+    "uri": "features\\register.feature"
+  }
+]

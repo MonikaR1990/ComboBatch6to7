@@ -1,0 +1,22 @@
+export class LoginPage
+{
+   constructor(page)
+   {
+    this.page = page
+    this.email = page.locator('[data-qa="login-email"]')
+    this.password = page.locator('[data-qa="login-password"]')
+    this.loginBtn = page.locator('[data-qa="login-button"]')
+
+    this.loggedInUser = page.locator("//a[contains(text(),'Logged')]")
+    this.errorMsg = page.locator("//p[contains(text(),'incorrect!')]")
+   }
+
+   async loginAs(emailId, password)
+   {
+        await this.email.fill(emailId)
+        await this.password.fill(password)
+        await this.loginBtn.click();
+   }
+    
+
+}
